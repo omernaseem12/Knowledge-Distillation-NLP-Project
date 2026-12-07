@@ -1,0 +1,32 @@
+{
+  "best_config": {
+    "selection_metric": "val_accuracy",
+    "selection_rule": "argmax over sweep rows; test never used",
+    "temperature": 2.0,
+    "alpha": 0.5,
+    "sweep_seed": 0,
+    "val_accuracy": 0.9458,
+    "test_accuracy_recorded_only": 0.856651376146789,
+    "n_sweep_configs": 18,
+    "sweep_csv": "/content/distillation-NLP/outputs/results/kd_sweep_seed0.csv",
+    "heatmap_val": "/content/distillation-NLP/outputs/figures/kd_t_alpha_heatmap_val.png"
+  },
+  "hard_summary": {
+    "n_seeds": 3,
+    "val_accuracy_mean": 0.9396,
+    "val_accuracy_std": 0.0009165151389911761,
+    "test_accuracy_mean": 0.8577981651376146,
+    "test_accuracy_std": 0.0075199983076858325
+  },
+  "kd_summary": {
+    "n_seeds": 3,
+    "val_accuracy_mean": 0.9430000000000001,
+    "val_accuracy_std": 0.0027055498516937175,
+    "test_accuracy_mean": 0.8589449541284404,
+    "test_accuracy_std": 0.004998737320574143
+  },
+  "mcnemar_csv": "/content/distillation-NLP/outputs/results/kd_vs_hard_mcnemar.csv",
+  "sweep_csv": "/content/distillation-NLP/outputs/results/kd_sweep_seed0.csv",
+  "compare_csv": "/content/distillation-NLP/outputs/results/kd_vs_hard_seed_summary.csv",
+  "explanation": "/content/distillation-NLP/outputs/results/kd_m4_explanation.txt"
+}

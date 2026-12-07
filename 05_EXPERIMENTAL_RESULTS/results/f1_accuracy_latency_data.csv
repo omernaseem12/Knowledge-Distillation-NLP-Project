@@ -1,0 +1,5 @@
+role,display_name,latency_bs1_median_ms,test_accuracy,has_accuracy,total_params,disk_size_mb
+teacher,Teacher (BERT-base),46.967583475634456,0.9323394495412844,True,109483778,437.958624
+hard_student,Hard-label student,2.988041494973004,0.8577981651376146,True,11171074,44.692608
+kd_student,KD student (logit),2.9958124505355954,0.8589449541284404,True,11171074,44.692608
+distilbert_ref,DistilBERT (ref),23.006291477940977,,False,66955010,267.83256

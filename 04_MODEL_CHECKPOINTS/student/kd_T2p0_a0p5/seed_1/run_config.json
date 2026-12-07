@@ -1,0 +1,15 @@
+{
+  "mode": "kd",
+  "seed": 1,
+  "temperature": 2.0,
+  "alpha": 0.5,
+  "model_name": "google/bert_uncased_L-4_H-256_A-4",
+  "tokenizer_name": "bert-base-uncased",
+  "epochs": 5,
+  "learning_rate": 0.0001,
+  "batch_size": 32,
+  "warmup_steps": 584,
+  "fp16_used": true,
+  "total_params": 11171074,
+  "selection": "best_validation_accuracy"
+}

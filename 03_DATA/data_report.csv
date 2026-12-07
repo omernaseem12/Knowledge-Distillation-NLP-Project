@@ -1,0 +1,4 @@
+split,n_examples,n_label_0,n_label_1,pct_label_0,pct_label_1,word_len_mean,word_len_std,word_len_min,word_len_median,word_len_max,token_len_mean,token_len_std,token_len_min,token_len_median,token_len_max
+train,62349,27514,34835,44.13,55.87,9.42,8.08,1.0,7.0,52.0,13.32,9.55,3.0,10.0,66.0
+validation,5000,2266,2734,45.32,54.68,9.29,8.03,1.0,7.0,50.0,13.26,9.53,3.0,10.0,59.0
+test,872,428,444,49.08,50.92,19.55,8.76,2.0,19.0,47.0,25.16,10.37,4.0,24.5,55.0

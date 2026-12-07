@@ -1,0 +1,29 @@
+M7 master table notes
+=====================
+
+This table uses ONLY saved experiment outputs.
+Blank / NaN means the value was not available — it was not invented.
+Accuracy/F1 means are over seeds when multiple seeds exist.
+Efficiency (size/latency/throughput) comes from M5 (one CPU run).
+
+Teacher test accuracy from /Users/omerchaudhry/NLP-Projects/distillation-project/outputs/results/teacher_metrics.csv
+DistilBERT: efficiency from M5 only; accuracy/F1 left blank (not fine-tuned / no metrics CSV).
+Hard-label: 3 seeds from /Users/omerchaudhry/NLP-Projects/distillation-project/outputs/results/student_hard_metrics.csv (duplicates by seed removed).
+Logit KD (kd_T2p0_a0p5): 3 seeds from /Users/omerchaudhry/NLP-Projects/distillation-project/outputs/results/student_kd_T2p0_a0p5_metrics.csv. T/alpha chosen by validation in M4.
+Hidden-state KD: SKIPPED (no metrics CSV found).
+BiLSTM student: SKIPPED (no metrics CSV found).
+
+Consistency checks
+------------------
+- Quality metric: test-set accuracy / macro-F1 on the fixed M1 test split.
+- Retention: model_test_accuracy / teacher_test_accuracy.
+- Compression: teacher_params / model_params (from M5).
+- Speed-up: teacher_median_latency / model_median_latency (M5, same CPU settings).
+- Hard and KD students share architecture; efficiency differences are noise only.
+
+Related files (not duplicated here)
+-----------------------------------
+- M4 sweep: outputs/results/kd_sweep_seed0.csv
+- M4 McNemar: outputs/results/kd_vs_hard_mcnemar.csv
+- M6 scarcity: outputs/results/scarcity_comparison.csv
+- M5 efficiency: outputs/results/efficiency.csv

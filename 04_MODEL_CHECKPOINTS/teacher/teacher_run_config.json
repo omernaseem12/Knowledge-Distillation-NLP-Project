@@ -1,0 +1,34 @@
+{
+  "config": {
+    "model_name": "bert-base-uncased",
+    "num_labels": 2,
+    "epochs": 3,
+    "learning_rate": 2e-05,
+    "batch_size": 32,
+    "max_length": 128,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.06,
+    "lr_scheduler_type": "linear",
+    "fp16": true,
+    "load_best_model_at_end": false,
+    "dataset": "glue",
+    "subset": "sst2",
+    "seed": 42,
+    "val_size": 5000,
+    "output_dir": "outputs/checkpoints/teacher",
+    "logits_dir": "outputs/logits",
+    "results_dir": "outputs/results",
+    "config_save_name": "teacher_run_config.json",
+    "metrics_csv": "teacher_metrics.csv"
+  },
+  "resolved": {
+    "config_path": "configs/teacher.yaml",
+    "device": "Tesla T4",
+    "fp16_used": true,
+    "warmup_steps": 350,
+    "n_train": 62349,
+    "n_validation": 5000,
+    "n_test": 872,
+    "model_selection": "final_epoch"
+  }
+}

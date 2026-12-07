@@ -1,0 +1,12 @@
+{
+  "selection_metric": "val_accuracy",
+  "selection_rule": "argmax over sweep rows; test never used",
+  "temperature": 2.0,
+  "alpha": 0.5,
+  "sweep_seed": 0,
+  "val_accuracy": 0.9458,
+  "test_accuracy_recorded_only": 0.856651376146789,
+  "n_sweep_configs": 18,
+  "sweep_csv": "/content/distillation-NLP/outputs/results/kd_sweep_seed0.csv",
+  "heatmap_val": "/content/distillation-NLP/outputs/figures/kd_t_alpha_heatmap_val.png"
+}

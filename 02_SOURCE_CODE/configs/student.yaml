@@ -1,0 +1,58 @@
+# Student model hyperparameters (Milestones M3–M4)
+# Hard-label and KD use the SAME architecture and data.
+
+model_name: google/bert_uncased_L-4_H-256_A-4
+num_labels: 2
+
+# Same tokenizer as the teacher (shared WordPiece vocab)
+tokenizer_name: bert-base-uncased
+
+# Training (blueprint starting settings)
+epochs: 5
+learning_rate: 1.0e-4
+batch_size: 32
+max_length: 128
+weight_decay: 0.01
+warmup_ratio: 0.06          # 6% of total steps
+lr_scheduler_type: linear   # linear decay after warmup
+fp16: true                  # use on Colab T4 when CUDA is available
+
+# Student model selection: keep BEST validation accuracy epoch
+load_best_model_at_end: true
+metric_for_best_model: eval_accuracy
+greater_is_better: true
+
+# Distillation defaults (used when --kd is enabled)
+# Choose T and alpha on validation only — never on test.
+temperature: 2.0
+alpha: 0.5
+
+# Reproducibility: train with seeds 0, 1, 2
+seed: 0
+seeds: [0, 1, 2]
+
+# Hyperparameter sweep candidates (Milestone M4)
+# Core grid from the blueprint: T in {1,2,4,8} × alpha in {0.3,0.5,0.7} = 12 runs
+# Optional extras via: python src/sweep_kd.py --extra_T 12,16
+# Selection is ALWAYS by validation accuracy — never by test.
+sweep_T: [1, 2, 4, 8]
+sweep_alpha: [0.3, 0.5, 0.7]
+
+# Data (reuses M1 fixed splits)
+dataset: glue
+subset: sst2
+val_size: 5000
+data_seed: 42
+
+# Milestone M6: label scarcity
+# Fractions of the FULL train split. Hard and KD share one fixed subset
+# per fraction (indices saved under scarcity_indices_dir).
+# Teacher soft labels still come from the FULL-data teacher (M2 logits).
+scarcity_fractions: [0.01, 0.10, 1.00]
+scarcity_subset_seed: 42
+scarcity_indices_dir: outputs/data/scarcity
+
+# Outputs
+output_dir: outputs/checkpoints/student
+logits_dir: outputs/logits
+results_dir: outputs/results

@@ -1,0 +1,23 @@
+{
+  "settings": {
+    "max_length": 128,
+    "cpu_threads": 4,
+    "warmup_runs": 20,
+    "timed_runs": 200,
+    "batch_sizes": [
+      1,
+      32
+    ],
+    "quick": false,
+    "kd_tag": "kd_T2p0_a0p5",
+    "seed": 0
+  },
+  "machine": {
+    "cpu_model": "Apple M1",
+    "machine": "Omers-MacBook-Pro.local",
+    "platform": "macOS-26.1-arm64-arm-64bit-Mach-O",
+    "python_version": "3.13.3",
+    "torch_version": "2.15.0"
+  },
+  "output_csv": "/Users/omerchaudhry/NLP-Projects/distillation-project/outputs/results/efficiency.csv"
+}

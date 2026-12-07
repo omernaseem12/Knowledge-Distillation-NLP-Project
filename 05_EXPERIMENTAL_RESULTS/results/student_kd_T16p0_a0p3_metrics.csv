@@ -1,0 +1,2 @@
+mode,seed,temperature,alpha,val_accuracy,val_macro_f1,test_accuracy,test_macro_f1,total_params,checkpoint,curves_csv
+kd,0,16.0,0.3,0.9438,0.9432750422822991,0.8589449541284404,0.8587426494313803,11171074,/content/distillation-NLP/outputs/checkpoints/student/kd_T16p0_a0p3/seed_0,/content/distillation-NLP/outputs/results/student_kd_T16p0_a0p3_seed0_curves.csv

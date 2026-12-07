@@ -1,0 +1,9 @@
+role,display_name,total_params_m,disk_size_mb,latency_bs1_median_ms
+teacher,"Teacher
+BERT-base",109.483778,437.958624,46.967583475634456
+distilbert_ref,"DistilBERT
+(reference)",66.95501,267.83256,23.006291477940977
+hard_student,"Hard-label
+student",11.171074,44.692608,2.988041494973004
+kd_student,"KD
+student",11.171074,44.692608,2.9958124505355954

@@ -1,0 +1,32 @@
+# Teacher model hyperparameters (Milestone M2)
+# Train the teacher ONCE. Do not retune using the test set.
+
+model_name: bert-base-uncased
+num_labels: 2
+
+# Training (blueprint starting settings)
+epochs: 3
+learning_rate: 2.0e-5
+batch_size: 32
+max_length: 128
+weight_decay: 0.01
+warmup_ratio: 0.06          # 6% of total training steps
+lr_scheduler_type: linear   # linear decay after warmup
+fp16: true                  # use on Colab T4 when CUDA is available
+
+# Model selection for the teacher: keep the FINAL epoch (not best-val)
+# (Student models later will pick the best validation epoch instead.)
+load_best_model_at_end: false
+
+# Data (reuses M1 fixed splits, seed 42)
+dataset: glue
+subset: sst2
+seed: 42
+val_size: 5000
+
+# Outputs
+output_dir: outputs/checkpoints/teacher
+logits_dir: outputs/logits
+results_dir: outputs/results
+config_save_name: teacher_run_config.json
+metrics_csv: teacher_metrics.csv

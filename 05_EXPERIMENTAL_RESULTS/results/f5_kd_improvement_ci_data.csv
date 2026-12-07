@@ -1,0 +1,2 @@
+condition,label_fraction,label_percent,n_seeds,delta_mean,delta_std,ci95_half,source
+100% labels (full data),1.0,100,3,0.0011467889908256905,0.003972593595341502,0.009868469563645656,student_hard_metrics.csv + student_kd_T2p0_a0p5_metrics.csv

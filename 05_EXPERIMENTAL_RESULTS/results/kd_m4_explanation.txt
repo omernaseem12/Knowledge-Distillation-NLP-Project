@@ -1,0 +1,25 @@
+M4 result explanation
+=====================
+Best (T, alpha) chosen by VALIDATION accuracy only: T=2.0, alpha=0.5 (val=0.9458).
+Test accuracy was NOT used to choose hyperparameters.
+
+Hard-label test accuracy: 0.8578 ± 0.0075
+KD test accuracy:         0.8589 ± 0.0050
+KD − hard difference:     +0.0011
+
+McNemar pooled p-value: 0.86905
+Significant at 0.05? False
+Examples only KD correct: 75
+Examples only hard correct: 72
+
+Interpretation: KD is slightly higher on average, but the paired McNemar test does not show a clear significant difference.
+
+Note on validation vs test gap:
+Validation is carved from the official train split (short sentences).
+Test is the GLUE SST-2 validation set (longer sentences).
+High val and lower test usually means distribution shift, not leakage.
+
+About reaching ~90% test accuracy:
+The 4-layer student (~11M params) often lands in the mid-80s on this
+test split. Extra temperatures can help a little by softening teacher
+labels, but 90%+ is not guaranteed and may be above this student's capacity.

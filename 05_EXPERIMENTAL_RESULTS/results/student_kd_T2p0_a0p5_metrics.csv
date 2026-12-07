@@ -1,0 +1,4 @@
+mode,seed,temperature,alpha,val_accuracy,val_macro_f1,test_accuracy,test_macro_f1,total_params,checkpoint,curves_csv
+kd,0,2.0,0.5,0.9458,0.9452979644100886,0.856651376146789,0.8565832876110329,11171074,/content/distillation-NLP/outputs/checkpoints/student/kd_T2p0_a0p5/seed_0,/content/distillation-NLP/outputs/results/student_kd_T2p0_a0p5_seed0_curves.csv
+kd,1,2.0,0.5,0.9404,0.939864107412229,0.8646788990825688,0.8645392311743023,11171074,/content/distillation-NLP/outputs/checkpoints/student/kd_T2p0_a0p5/seed_1,/content/distillation-NLP/outputs/results/student_kd_T2p0_a0p5_seed1_curves.csv
+kd,2,2.0,0.5,0.9428,0.9422944439315062,0.8555045871559633,0.8554772177207197,11171074,/content/distillation-NLP/outputs/checkpoints/student/kd_T2p0_a0p5/seed_2,/content/distillation-NLP/outputs/results/student_kd_T2p0_a0p5_seed2_curves.csv
